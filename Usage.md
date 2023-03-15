@@ -7,3 +7,5 @@
 1. Open a terminal and run `npm install`
 1. Edit the start.sh script and change the `BURGERPANEL_MONGODB` variable
 1. Run the start.sh script using `bash start.sh`
+
+Pro tip: Use tmux when running the start.sh script so you can attach and detach
