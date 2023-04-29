@@ -12,4 +12,6 @@
 1. Click on "Finish and close" and then on "Connect" and "Connect your application". Save the connection string somewhere and replace `<password>` with your password
 
 ## Host yourself (Docker)
-Install docker and docker-compose and run "docker-compose up" in the Server folder if you downloaded the source code or the main folder if you downloaded the release
+Install docker and docker-compose and run "docker-compose up" using these files: https://raw.githubusercontent.com/TheBlueBurger/BurgerPanel/master/Server/docker-compose.yml and https://raw.githubusercontent.com/TheBlueBurger/BurgerPanel/master/Server/init-mongo-user.js
+
+You may change the password in the files
